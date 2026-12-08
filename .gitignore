@@ -1,0 +1,23 @@
+
+# Node.js dependencies
+node_modules/
+npm-debug.log*
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Log files
+*.log
+
+# Database files
+*.db
+*.sqlite
+*.dump
+*.sql.backup
+
+# Operating system files
+.DS_Store
+Thumbs.db
+

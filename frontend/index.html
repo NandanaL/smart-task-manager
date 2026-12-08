@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow - Smart Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>TaskFlow</h1>
+            <p>Your personal productivity dashboard</p>
+        </header>
+
+        <section id="auth-section" class="card">
+            <h2>Welcome to TaskFlow</h2>
+            <p>Manage your daily tasks efficiently.</p>
+
+            <form id="login-form">
+                <h3>Login</h3>
+                <input type="email" id="login-email"
+                       placeholder="Email address" required>
+
+                <input type="password" id="login-password"
+                       placeholder="Password" required>
+
+                <button type="submit">Login</button>
+            </form>
+
+            <hr>
+
+            <form id="register-form">
+                <h3>Create an Account</h3>
+                <input type="text" id="register-name"
+                       placeholder="Full name" required>
+
+                <input type="email" id="register-email"
+                       placeholder="Email address" required>
+
+                <input type="password" id="register-password"
+                       placeholder="Password (minimum 8 characters)"
+                       minlength="8" required>
+
+                <button type="submit">Register</button>
+            </form>
+
+            <p id="auth-message"></p>
+        </section>
+
+        <section id="dashboard" class="card" hidden>
+            <div class="dashboard-header">
+                <h2>My Dashboard</h2>
+                <button id="logout-btn">Logout</button>
+            </div>
+
+            <h3 id="welcome-message">Welcome!</h3>
+
+            <div class="stats">
+                <div class="stat-card">
+                    <h3 id="total-count">0</h3>
+                    <p>Total Tasks</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3 id="completed-count">0</h3>
+                    <p>Completed</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3 id="pending-count">0</h3>
+                    <p>Pending</p>
+                </div>
+            </div>
+
+            <form id="task-form">
+                <h3>Add a New Task</h3>
+
+                <input type="text" id="task-title"
+                       placeholder="Enter task title" required>
+
+                <textarea id="task-description"
+                          placeholder="Task description"></textarea>
+
+                <select id="task-priority">
+                    <option value="Low">Low Priority</option>
+                    <option value="Medium" selected>Medium Priority</option>
+                    <option value="High">High Priority</option>
+                </select>
+
+                <input type="date" id="task-date">
+
+                <button type="submit">Add Task</button>
+            </form>
+
+            <h3>My Tasks</h3>
+            <div id="task-list"></div>
+
+            <h3>Suggested Tasks</h3>
+            <ul id="suggestions">
+                <li>Plan your daily activities</li>
+                <li>Review your learning goals</li>
+                <li>Organize your workspace</li>
+            </ul>
+        </section>
+
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
+
